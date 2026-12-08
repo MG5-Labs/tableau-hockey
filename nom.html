@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>On cherche un nom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Page temporaire : remue-méninges pour le nom du produit (à retirer une fois le nom choisi) */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1119);--ink:light-dark(#141821,#e8ebf2);--dim:light-dark(#5b6272,#9aa3b5);--line:light-dark(#dfe3ea,#262c3a);--soft:light-dark(#f3f5f9,#161b27);--red:light-dark(#d01f2c,#ff5561);--band:#0b1020}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,"Segoe UI",system-ui,sans-serif}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,38px);margin:0 0 14px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(4vw,16px)}
+.top{background:var(--band);color:#eef1f7;padding:clamp(28px,5vw,56px) 0}
+.top h1{font-size:clamp(42px,6.5vw,68px)}
+.top .sub{font-family:"Barlow Condensed",sans-serif;font-size:23px;color:#ffb020;margin:6px 0 16px}
+.top p{color:#c9cfdb}
+section{padding:clamp(30px,5vw,52px) 0;border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:var(--soft)}
+.names{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.names li{border-left:4px solid var(--red);padding:4px 0 4px 16px}
+.names b{display:block;font:700 28px/1.1 "Barlow Condensed",sans-serif}
+.names.small b{font-size:22px}
+.names span{color:var(--dim)}
+ul.rules{margin:0;padding-left:22px;display:grid;gap:6px}
+.btn{display:inline-block;margin-top:6px;padding:10px 18px;border-radius:999px;background:#e22430;color:#fff;font-weight:600;text-decoration:none}
+footer{padding:28px 0;color:var(--dim);font-size:15px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>On cherche un nom</h1>
+    <div class="sub">Pour le petit tableau de scores de hockey</div>
+    <p>L'appareil est presque prêt : un petit écran tactile qui suit nos équipes tout seul, affiche le match en direct et fait sonner une sirène à chaque but. Il lui manque un vrai nom. « JumboTron », le nom de travail, est une marque déposée : on ne peut pas le garder.</p>
+    <a class="btn" href="./">Voir le manuel de l'appareil</a>
+  </div>
+</header>
+
+<main>
+
+<section>
+  <div class="wrap">
+    <h2>Le ton recherché</h2>
+    <p>Un nom qui dit ce que c'est, mais un peu comique, ironique, voire passif-agressif. L'esprit du partisan qui chiale contre l'arbitre depuis son salon.</p>
+    <ul class="rules">
+      <li>Court, et facile à dire à voix haute.</li>
+      <li>On doit comprendre que ça parle de hockey.</li>
+      <li>Il apparaît sur l'écran de démarrage, en haut du manuel et dans le nom du réseau Wi-Fi au premier branchement.</li>
+      <li>Aucun produit ne doit déjà porter ce nom (on vérifie avant de choisir).</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Les finalistes</h2>
+    <ul class="names">
+      <li><b>Le Chialomètre</b><span>Il mesure en direct à quel point on va chialer contre l'arbitre.</span></li>
+      <li><b>Le Partisan de salon</b><span>Celui qui coache mieux que l'entraîneur, assis sur son divan.</span></li>
+      <li><b>Le Cinquième trio</b><span>Il ne joue jamais, mais il a toujours une opinion.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Les autres idées</h2>
+    <ul class="names small">
+      <li><b>Le Gérant d'estrade</b><span>Celui qui sait tout mieux que tout le monde, depuis les gradins.</span></li>
+      <li><b>Le Désavantage numérique</b><span>Pour le côté passif-agressif.</span></li>
+      <li><b>Je te l'avais dit</b><span>Le cri du cœur après chaque but de l'autre équipe.</span></li>
+    </ul>
+    <p style="margin-top:22px">Une meilleure idée ? Notez-la et envoyez-la à Marc.</p>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">Page temporaire, le temps de choisir le nom.</div></footer>
+
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manuel du JumboTron</title>
+<meta name="claude:search" content="Manuel de l'utilisateur illustré d'un petit tableau de scores de hockey à écran tactile. Il explique le premier démarrage et le Wi-Fi, le choix des équipes, l'écran principal, les buts, le calendrier, les réglages, les mises à jour et quoi faire en cas de problème, avec des captures de chaque écran. Mode d'emploi, guide d'utilisation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a friendly family manual, calm and precise, printable
+   IDEA the printed booklet that comes in the box with an arena scoreboard
+   PICTURE the device's own screens, framed like the real screen, the main one large and annotated
+   COLOUR white paper, near-black ink, scoreboard red for key marks; the screens bring their own night palette
+   TYPE Barlow Condensed (the scoreboard's condensed lettering) + Barlow
+   LAYOUT title band with the large live screen; then sections of text beside a screen, stacked on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1119);--ink:light-dark(#141821,#e8ebf2);--dim:light-dark(#5b6272,#9aa3b5);--line:light-dark(#dfe3ea,#262c3a);--soft:light-dark(#f3f5f9,#161b27);--red:light-dark(#d01f2c,#ff5561);--band:#0b1020;--bezel:#05070d}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,42px);margin-bottom:14px}
+h3{font-size:24px;margin:26px 0 8px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px)}
+.top{background:var(--band);color:#eef1f7;padding:clamp(28px,5vw,64px) 0}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:center}
+.top h1{font-size:clamp(44px,6.5vw,76px)}
+.top .sub{font-family:"Barlow Condensed",sans-serif;font-size:24px;color:#ffb020;margin:6px 0 18px}
+.top p{color:#c9cfdb;max-width:34em}
+.quick{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.quick li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;color:#e8ebf2}
+.quick b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e22430;color:#fff;font-family:"Barlow Condensed",sans-serif;font-size:19px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:14px 10px;text-decoration:none;font-weight:600;font-size:15px;color:var(--dim)}
+nav a:hover,nav a:focus-visible{color:var(--red)}
+section{padding:clamp(36px,5vw,64px) 0;border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:clamp(24px,4vw,48px);align-items:start}
+.two.flip{grid-template-columns:minmax(0,480px) minmax(0,1fr)}
+.lead{font-size:19px;max-width:40em}
+.screen{margin:0}
+.screen .px{display:block;background:var(--bezel);border-radius:16px;padding:clamp(8px,1.6vw,14px);border:1px solid #2a3142}
+.screen img{display:block;width:100%;height:auto;border-radius:4px}
+.screen figcaption{font-size:15px;color:var(--dim);margin-top:8px}
+.top .screen figcaption{color:#9aa3b5}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:22px}
+.anat{position:relative}
+.pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:#ffffff;color:#0b1020;border:2px solid #e22430;font:700 15px/22px "Barlow Condensed",sans-serif;text-align:center}
+ol.legend{padding:0;margin:0;list-style:none;counter-reset:n;display:grid;gap:8px}
+ol.legend li{counter-increment:n;display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px}
+ol.legend li::before{content:counter(n);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:2px solid var(--red);font:700 15px "Barlow Condensed",sans-serif}
+.steps{padding:0;margin:0 0 12px;list-style:none;counter-reset:s;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font:700 18px "Barlow Condensed",sans-serif}
+.note{border-left:4px solid var(--red);background:var(--bg);padding:12px 16px;margin:16px 0;border-radius:0 8px 8px 0}
+section:nth-of-type(even) .note{background:var(--bg)}
+.path{font-weight:600;white-space:nowrap}
+.tag{display:inline-block;padding:1px 9px;border-radius:999px;font:700 14px/1.5 "Barlow Condensed",sans-serif;background:#1d2434;color:#ffb020;white-space:nowrap}
+.tag.but{background:#ffb020;color:#141414}
+.tag.pen{background:transparent;color:var(--ink);border:1px solid var(--dim)}
+.tag.live{background:#e22430;color:#fff}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:"Barlow Condensed",sans-serif;font-size:18px}
+td:first-child{font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 40px}
+.cols h3{margin-top:10px}
+footer{padding:32px 0;color:var(--dim);font-size:15px}
+@media(max-width:860px){.top .wrap,.two,.two.flip{grid-template-columns:minmax(0,1fr)}.two.flip>.screen{order:2}}
+@media(max-width:600px){body{font-size:16px}table{font-size:14px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.pin{width:22px;height:22px;font-size:13px;line-height:18px}}
+@media print{nav{display:none}body{font-size:12pt}.top{background:#fff;color:#000}.top p,.top .quick li{color:#000}.top .sub{color:#b36b00}section{break-inside:auto;background:#fff!important}figure,tr,.note{break-inside:avoid}h2,h3{break-after:avoid}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div>
+      <h1>Hockey JumboTron</h1>
+      <div class="sub">Manuel de l'utilisateur · version 1.6.1</div>
+      <p>Votre petit tableau de scores suit vos équipes tout seul : il montre le match en direct, le pointage, les buts, les pénalités, le calendrier et le classement. Une fois branché et relié au Wi-Fi, vous n'avez rien à toucher.</p>
+      <ul class="quick">
+        <li><b>1</b><span>Branchez l'appareil et reliez-le au Wi-Fi de la maison avec votre téléphone.</span></li>
+        <li><b>2</b><span>Touchez l'engrenage et choisissez vos équipes.</span></li>
+        <li><b>3</b><span>C'est tout. Le match en cours s'affiche tout seul, et la sirène sonne à chaque but de vos équipes.</span></li>
+      </ul>
+    </div>
+    <figure class="screen">
+      <span class="px"><img src="images/01_direct.png" alt="Écran principal pendant un match en direct : Toronto 1, Montréal 2, 2e période, 2:55 à jouer"></span>
+      <figcaption>L'écran principal pendant un match en direct. Les captures de ce manuel montrent les équipes par leurs couleurs et leurs abréviations ; votre appareil affiche leurs logos.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a href="#demarrage">Premier démarrage</a>
+    <a href="#ecran">L'écran principal</a>
+    <a href="#match">Pendant le match</a>
+    <a href="#but">BUT!</a>
+    <a href="#calendrier">Calendrier</a>
+    <a href="#reglages">Réglages</a>
+    <a href="#nuit">Mode nuit</a>
+    <a href="#maj">Mises à jour</a>
+    <a href="#aide">Si ça ne marche pas</a>
+  </div>
+</nav>
+
+<main>
+
+<section id="demarrage">
+  <div class="wrap">
+    <h2>Premier démarrage : le Wi-Fi, puis vos équipes</h2>
+    <div class="two">
+      <div>
+        <h3>Relier l'appareil au Wi-Fi</h3>
+        <p>Au premier démarrage, l'appareil ne connaît pas encore votre réseau. Il crée alors son propre petit réseau Wi-Fi et affiche l'écran « Configuration Wi-Fi ».</p>
+        <ol class="steps">
+          <li><span>Sur votre téléphone, ouvrez les réglages Wi-Fi et rejoignez le réseau dont le nom est écrit en jaune à l'écran, par exemple <b>HockeyJumboTron-1A2B</b>. Il n'a pas de mot de passe.</span></li>
+          <li><span>Une page « Hockey JumboTron » s'ouvre toute seule sur le téléphone. Si elle ne s'ouvre pas, tapez <b>http://192.168.4.1</b> dans le navigateur.</span></li>
+          <li><span>Touchez le nom du réseau de la maison dans la liste, entrez son mot de passe, puis touchez « Enregistrer et se connecter ».</span></li>
+          <li><span>L'écran du tableau affiche « Connecté ! ». Votre téléphone revient de lui-même à votre réseau habituel.</span></li>
+        </ol>
+        <div class="note">L'appareil fonctionne seulement sur un réseau <b>2,4 GHz</b>. Si votre routeur a deux réseaux (2,4 GHz et 5 GHz), choisissez celui en 2,4 GHz.</div>
+        <p>Pour changer de réseau plus tard (nouveau routeur, nouveau mot de passe) : <span class="path">Réglages › Wi-Fi › Relancer le portail de configuration</span>, puis les mêmes étapes.</p>
+      </div>
+      <figure class="screen">
+        <span class="px"><img src="images/20_portail.png" alt="Écran Configuration Wi-Fi avec le nom du réseau à rejoindre"></span>
+        <figcaption>L'écran « Configuration Wi-Fi » : le nom en jaune est celui du réseau à rejoindre avec le téléphone.</figcaption>
+      </figure>
+    </div>
+
+    <div class="two flip" style="margin-top:36px">
+      <figure class="screen">
+        <span class="px"><img src="images/16_equipes.png" alt="Grille des logos de la LNH pour choisir les équipes suivies"></span>
+        <figcaption>Le choix des équipes : un numéro jaune marque chaque équipe suivie et son ordre.</figcaption>
+      </figure>
+      <div>
+        <h3>Choisir vos équipes</h3>
+        <p>Tant qu'aucune équipe n'est choisie, l'écran principal affiche « Aucune équipe suivie ». Touchez l'<b>engrenage</b> en bas à droite, puis la tuile <b>Équipes</b>.</p>
+        <ul>
+          <li>Les onglets du haut changent de ligue : LNH, LAH, LHJMQ, LPHF, OHL et WHL. Vous pouvez aussi glisser le doigt vers la gauche ou la droite.</li>
+          <li>Touchez un logo pour <b>suivre</b> l'équipe ; touchez-le de nouveau pour la <b>retirer</b>.</li>
+          <li>Le numéro jaune donne l'ordre des équipes à l'écran principal. Une nouvelle équipe s'ajoute à la fin.</li>
+          <li>Vous pouvez suivre jusqu'à 12 équipes, de ligues différentes si vous voulez.</li>
+        </ul>
+        <p>Revenez en arrière avec la flèche en haut à gauche : le choix est enregistré.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ecran">
+  <div class="wrap">
+    <h2>L'écran principal fonctionne tout seul</h2>
+    <p class="lead">Chaque équipe suivie a sa propre « carte ». L'appareil choisit lui-même quoi montrer : un match en direct passe toujours en premier, et un but fait sauter l'écran sur son match.</p>
+    <div class="two">
+      <figure class="screen anat">
+        <span class="px" style="position:relative">
+          <img src="images/01_direct.png" alt="Écran principal annoté">
+          <span class="pin" style="left:14%;top:8%">1</span>
+          <span class="pin" style="left:65%;top:8%">2</span>
+          <span class="pin" style="left:79%;top:8%">3</span>
+          <span class="pin" style="left:5%;top:42%">4</span>
+          <span class="pin" style="left:50%;top:30%">5</span>
+          <span class="pin" style="left:30%;top:68%">6</span>
+          <span class="pin" style="left:76%;top:82%">7</span>
+          <span class="pin" style="left:13%;top:93%">8</span>
+          <span class="pin" style="left:60%;top:93%">9</span>
+          <span class="pin" style="left:86%;top:93%">10</span>
+        </span>
+      </figure>
+      <ol class="legend">
+        <li><span>La ligue du match.</span></li>
+        <li><span>L'état du match : <span class="tag">AUJOURD'HUI</span> ou <span class="tag">AVANT-MATCH</span>, <span class="tag live">EN DIRECT</span>, <span class="tag">ENTRACTE</span> ou <span class="tag">TERMINÉ</span>.</span></li>
+        <li><span>L'équipe suivie de cette carte et sa position (« MTL 1/3 » : première de trois), puis la force du signal Wi-Fi.</span></li>
+        <li><span>Petites flèches : touchez le bord gauche ou droit de l'écran pour passer à l'équipe précédente ou suivante.</span></li>
+        <li><span>Le pointage, avec le nombre de tirs sous chaque équipe. <b>L'équipe qui reçoit est toujours à droite</b>, comme à la télévision.</span></li>
+        <li><span>La période et le temps qui reste.</span></li>
+        <li><span>Le bandeau : le dernier but (buteur et passeurs) pendant un match, ou les pointages des autres matchs qui défilent.</span></li>
+        <li><span>Le <b>calendrier</b>.</span></li>
+        <li><span>Les points : un par équipe suivie ; le point blanc est la carte affichée.</span></li>
+        <li><span>Les <b>réglages</b> (engrenage).</span></li>
+      </ol>
+    </div>
+
+    <div class="cols" style="margin-top:30px">
+      <div>
+        <h3>Passer d'une équipe à l'autre</h3>
+        <p>Glissez le doigt vers la gauche ou la droite, ou touchez les petites flèches sur les côtés. L'écran reste sur votre choix pendant une minute, puis l'appareil reprend la main.</p>
+        <p>Si plusieurs de vos équipes jouent en même temps, l'écran passe de l'une à l'autre toutes les 15 secondes. Quand il y a un but, il montre ce match pendant 30 secondes.</p>
+      </div>
+      <div>
+        <h3>Toucher le centre</h3>
+        <p>Pendant un match ou après la fin, touchez le centre de l'écran pour ouvrir les <a href="#details">détails du match</a>.</p>
+        <p>Quand il n'y a pas de match, toucher le centre fait passer tout de suite de la carte de l'équipe au classement de sa ligue.</p>
+      </div>
+    </div>
+
+    <h3>Avant, pendant et après le match</h3>
+    <div class="shots">
+      <figure class="screen"><span class="px"><img src="images/04_avant_match.png" alt="Écran avant le match"></span><figcaption><b>Avant le match</b> : l'heure de la mise au jeu, l'aréna et le temps qui reste avant le début. « @ » : l'équipe de gauche joue à l'étranger.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/02b_entracte.png" alt="Écran pendant l'entracte"></span><figcaption><b>Entracte</b> : le pointage reste affiché, avec la période qui vient de finir.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/03_termine.png" alt="Écran du match terminé"></span><figcaption><b>Match terminé</b> : le pointage final, et les buteurs qui défilent dans le bandeau.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/05_veille.png" alt="Écran sans match avec l'horloge"></span><figcaption><b>Sans match</b> : l'heure et la date, le prochain match et le dernier résultat de l'équipe.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/13_veille_classement.png" alt="Classement de la ligue"></span><figcaption><b>Classement</b> : il revient en alternance avec la carte de l'équipe quand il n'y a pas de match.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="match">
+  <div class="wrap">
+    <h2>Pendant le match : avantages numériques et filet désert</h2>
+    <div class="two">
+      <div>
+        <h3>Avantage numérique</h3>
+        <p>Quand une équipe est en avantage numérique, sa moitié de l'écran se colore et une bannière <b>« AVANTAGE NUMÉRIQUE »</b> apparaît sous son nom, avec le temps qui reste à la pénalité.</p>
+        <p>Si ce n'est pas le 5 contre 4 habituel, le nombre de joueurs s'ajoute dans la bannière, par exemple <b>5v3</b> quand deux joueurs adverses sont au banc des pénalités.</p>
+        <h3>4 contre 4</h3>
+        <p>Quand chaque équipe a un joueur au banc des pénalités, une pastille <b>4v4</b> apparaît à côté de <span class="tag live">EN DIRECT</span>.</p>
+        <h3>Filet désert</h3>
+        <p>Quand une équipe retire son gardien pour un attaquant de plus, une boîte <b>« FILET DÉSERT »</b> à sa couleur apparaît sous son nom. Si cette équipe est aussi en avantage numérique, c'est la bannière qui affiche « FILET DÉSERT ».</p>
+      </div>
+      <figure class="screen">
+        <span class="px"><img src="images/02_direct_an.png" alt="Montréal en avantage numérique, 1:25 à faire"></span>
+        <figcaption>Montréal en avantage numérique : 1 min 25 s à faire.</figcaption>
+      </figure>
+    </div>
+    <div class="shots">
+      <figure class="screen"><span class="px"><img src="images/02d_5c3.png" alt="Avantage numérique à 5 contre 3"></span><figcaption>Un 5 contre 3 : « 5v3 » s'ajoute à la bannière.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/02c_4c4.png" alt="Pastille 4v4 à côté de EN DIRECT"></span><figcaption>Un 4 contre 4 : la pastille « 4v4 » à côté de EN DIRECT.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/02f_filet_desert.png" alt="Filet désert"></span><figcaption>Un gardien retiré : la boîte « FILET DÉSERT ».</figcaption></figure>
+    </div>
+
+    <div class="two flip" id="details" style="margin-top:40px">
+      <figure class="screen">
+        <span class="px"><img src="images/12b_details_penalites.png" alt="Détails du match avec les buts et les pénalités"></span>
+        <figcaption>Les détails du match : chaque ligne commence par « BUT » ou « PÉNALITÉ ».</figcaption>
+      </figure>
+      <div>
+        <h3 style="margin-top:0">Les détails du match</h3>
+        <p>Touchez le centre de l'écran principal. Vous voyez le pointage, les tirs, puis tout le match période par période, dans l'ordre :</p>
+        <ul>
+          <li><span class="tag but">BUT</span> : l'équipe, le moment du but, le buteur et ses passeurs en dessous, puis le pointage après le but.</li>
+          <li><span class="tag pen">PÉNALITÉ</span> : l'équipe, le moment, le joueur puni, l'infraction et sa durée.</li>
+        </ul>
+        <p>Une petite pastille à côté d'un but indique un but spécial :</p>
+        <div class="scroll"><table>
+          <tbody>
+            <tr><td><span class="tag">AN</span></td><td>but en avantage numérique</td></tr>
+            <tr><td><span class="tag">DN</span></td><td>but en désavantage numérique</td></tr>
+            <tr><td><span class="tag">FD</span></td><td>but dans un filet désert</td></tr>
+          </tbody>
+        </table></div>
+        <p style="margin-top:12px">Glissez le doigt vers le haut ou le bas pour faire défiler. Touchez l'écran pour revenir ; il revient aussi tout seul après 20 secondes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="but">
+  <div class="wrap">
+    <h2>BUT! La sirène, l'écran et la lumière</h2>
+    <div class="two">
+      <div>
+        <p>À chaque but dans un match d'une de vos équipes, l'écran au complet passe aux couleurs et au logo de l'équipe qui marque, et affiche <b>BUT!</b>. La lumière au dos de l'appareil clignote aux mêmes couleurs.</p>
+        <ul>
+          <li><b>But de votre équipe</b> : la sirène de but retentit.</li>
+          <li><b>But de l'équipe adverse</b> : un son plus discret, un coup de sifflet d'arbitre par défaut. Vous pouvez le changer pour une sirène grave ou aucun son (<span class="path">Réglages › Son › But adverse</span>).</li>
+          <li><b>But refusé</b> (après une reprise vidéo, par exemple) : l'écran affiche « BUT REFUSÉ » pendant 3 secondes, avec un petit carillon, et le pointage est corrigé.</li>
+        </ul>
+        <p>La nuit, la sirène est coupée, et si l'écran est éteint, rien ne s'allume (voir <a href="#nuit">Mode nuit</a>).</p>
+        <div class="note">Les données arrivent quelques secondes après la vraie action, parfois jusqu'à une minute. Si vous regardez le match à la télévision, le tableau célèbre donc un peu en retard.</div>
+      </div>
+      <div class="shots" style="margin-top:0">
+        <figure class="screen"><span class="px"><img src="images/21_but.png" alt="Animation BUT! aux couleurs de l'équipe"></span><figcaption>L'animation BUT!</figcaption></figure>
+        <figure class="screen"><span class="px"><img src="images/22_but_refuse.png" alt="Écran BUT REFUSÉ"></span><figcaption>Un but refusé.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="calendrier">
+  <div class="wrap">
+    <h2>Le calendrier : les matchs passés et à venir</h2>
+    <p class="lead">Touchez l'icône du calendrier en bas à gauche de l'écran principal. Le bouton « Liste / Mois » en haut change de vue ; le bouton de droite (« Tous ») montre toutes vos équipes ; touchez-le pour n'en garder qu'une à la fois.</p>
+    <div class="shots">
+      <figure class="screen"><span class="px"><img src="images/08_calendrier_liste.png" alt="Calendrier en liste"></span><figcaption><b>Liste</b> : un match par ligne. Pour un match passé, <b>V</b> (victoire, en vert) ou <b>D</b> (défaite, en rouge) et le pointage ; pour un match à venir, l'heure. « vs » : à domicile ; « @ » : à l'étranger. La ligne d'aujourd'hui est en jaune. Glissez vers le haut ou le bas pour défiler.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/09_calendrier_mois.png" alt="Calendrier en mois"></span><figcaption><b>Mois</b> : les logos des équipes qui jouent chaque jour. Glissez vers la gauche ou la droite pour changer de mois. Touchez un jour pour voir ses matchs.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/10_calendrier_jour.png" alt="Matchs d'une journée"></span><figcaption><b>Une journée</b> (vue Mois, après avoir touché un jour) : ses matchs, avec l'heure ou le pointage final.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/11_resultat.png" alt="Résultat d'un match passé"></span><figcaption><b>Résultat</b> : touchez un match terminé pour voir ses buts et ses pénalités, comme dans les détails du match.</figcaption></figure>
+    </div>
+    <p style="margin-top:20px">Pour revenir : flèche en haut à gauche, ou glisser le doigt vers la droite. Sans toucher pendant 30 secondes, l'appareil revient tout seul à l'écran principal (c'est aussi vrai dans les réglages).</p>
+  </div>
+</section>
+
+<section id="reglages">
+  <div class="wrap">
+    <h2>Les réglages</h2>
+    <div class="two">
+      <div>
+        <p>Touchez l'engrenage en bas à droite de l'écran principal. Six tuiles s'affichent. Chaque changement s'applique tout de suite et reste enregistré, même si l'appareil est débranché.</p>
+        <p>Dans une liste de réglages : touchez un interrupteur pour l'activer ou le désactiver, les boutons <b>–</b> et <b>+</b> pour changer une valeur, ou un des choix proposés.</p>
+        <p>Un point jaune sur la tuile Système veut dire qu'une <a href="#maj">mise à jour</a> attend.</p>
+      </div>
+      <figure class="screen"><span class="px"><img src="images/15_reglages.png" alt="Les six tuiles des réglages"></span><figcaption>Les six tuiles des réglages.</figcaption></figure>
+    </div>
+    <div class="scroll" style="margin-top:24px">
+      <table class="stack">
+        <thead><tr><th>Tuile</th><th>Ce qu'on y trouve</th><th>Au départ</th></tr></thead>
+        <tbody>
+          <tr><td>Équipes</td><td>Suivre ou retirer des équipes, par ligue (voir <a href="#demarrage">Premier démarrage</a>).</td><td>aucune</td></tr>
+          <tr><td>Son</td><td><b>Sirène de but</b> oui ou non ; <b>Volume</b> ; <b>Tester la sirène</b> ; <b>But adverse</b> : aucun, sifflet ou sirène (toucher un choix le fait entendre).</td><td>sirène oui, volume 70 %, sifflet</td></tr>
+          <tr><td>Affichage</td><td><b>Luminosité</b> ; <b>Logos des équipes</b> (sinon, couleurs et abréviations) ; <b>Bandeau des autres matchs</b> ; <b>Mode nuit</b> et ses heures ; <b>La nuit, l'écran est</b> tamisé ou éteint ; vue du <b>Calendrier</b> à l'ouverture (Liste ou Mois).</td><td>80 %, logos oui, bandeau oui, nuit de 23 h à 7 h, tamisé, Liste</td></tr>
+          <tr><td>Wi-Fi</td><td>Le réseau, l'état de la connexion et l'adresse de l'appareil ; <b>Relancer le portail de configuration</b> pour changer de réseau.</td><td>—</td></tr>
+          <tr><td>Démo</td><td><b>Lancer la démo</b> : un match rejoué en accéléré (environ 5 minutes, puis il recommence) avec des buts, un but refusé, des avantages numériques et une prolongation. « DÉMO » s'affiche à l'écran. Pour revenir aux vrais matchs : <b>Arrêter la démo</b>.</td><td>arrêtée</td></tr>
+          <tr><td>Système</td><td>Version ; <b>Mise à jour</b> ; <b>Aide</b> (un code QR qui ouvre ce manuel sur votre téléphone) ; <b>Diagnostic</b> ; <b>Écran tourné de 180°</b> ; <b>Lumière au but</b> ; <b>Test du tactile</b> ; <b>Test des couleurs</b> ; <b>Redémarrer</b> ; <b>Réinitialisation complète</b> (efface le Wi-Fi, les équipes et les réglages, après confirmation).</td><td>lumière oui</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="shots">
+      <figure class="screen"><span class="px"><img src="images/17_son.png" alt="Réglages du son"></span><figcaption>Son.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/18_affichage.png" alt="Réglages de l'affichage"></span><figcaption>Affichage.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/19_systeme.png" alt="Réglages du système"></span><figcaption>Système.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="nuit">
+  <div class="wrap">
+    <h2>Le mode nuit garde la maison tranquille</h2>
+    <div class="cols">
+      <div>
+        <p>De 23 h à 7 h (heures à changer dans <span class="path">Réglages › Affichage</span>), l'appareil se fait discret :</p>
+        <ul>
+          <li>l'écran est <b>tamisé</b>, ou <b>éteint</b> si vous préférez ;</li>
+          <li>la sirène et le son du but adverse sont coupés ;</li>
+          <li>la lumière au dos suit l'écran : tamisée, ou éteinte avec lui.</li>
+        </ul>
+      </div>
+      <div>
+        <p>Touchez l'écran pour le réveiller : il reste allumé normalement pendant 30 secondes.</p>
+        <p>Pour ne jamais passer en mode nuit, désactivez <b>Mode nuit</b> dans <span class="path">Réglages › Affichage</span>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="maj">
+  <div class="wrap">
+    <h2>Les mises à jour arrivent par le Wi-Fi</h2>
+    <div class="two">
+      <div>
+        <p>Une fois par jour, l'appareil vérifie s'il existe une nouvelle version. Quand il y en a une, l'écran principal l'annonce (« Mise à jour v… disponible ») et un point jaune apparaît sur la tuile Système. Rien ne s'installe sans vous.</p>
+        <ol class="steps">
+          <li><span>Ouvrez <span class="path">Réglages › Système › Mise à jour</span>.</span></li>
+          <li><span>Touchez <b>Installer</b>. Ne débranchez pas l'appareil pendant l'installation.</span></li>
+          <li><span>L'appareil redémarre de lui-même avec la nouvelle version. Vos équipes et réglages sont conservés.</span></li>
+        </ol>
+        <p>Le bouton <b>Vérifier</b> cherche une nouvelle version tout de suite. Si une installation échoue (Wi-Fi coupé, par exemple), l'écran affiche « Échec de la mise à jour » : la version installée est conservée et vous pouvez réessayer plus tard.</p>
+        <p>Les nouveautés de chaque version sont décrites dans les notes de version.</p>
+      </div>
+      <div class="shots" style="margin-top:0">
+        <figure class="screen"><span class="px"><img src="images/19b_maj_disponible.png" alt="Une nouvelle version est disponible"></span><figcaption>Une nouvelle version est prête à installer.</figcaption></figure>
+        <figure class="screen"><span class="px"><img src="images/19c_maj_installation.png" alt="Installation en cours"></span><figcaption>Installation en cours : ne pas débrancher.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="aide">
+  <div class="wrap">
+    <h2>Si ça ne marche pas</h2>
+    <p class="lead">Dans presque tous les cas, commencez par <span class="path">Réglages › Système › Redémarrer</span>, ou débranchez l'appareil quelques secondes. Vos réglages restent enregistrés.</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Ce que vous voyez</th><th>Quoi faire</th></tr></thead>
+        <tbody>
+          <tr><td>« Connexion Wi-Fi... » qui ne finit pas</td><td>Le réseau a peut-être changé (nouveau routeur ou mot de passe). <span class="path">Réglages › Wi-Fi › Relancer le portail de configuration</span>, puis les étapes du <a href="#demarrage">premier démarrage</a>. Vérifiez que c'est un réseau 2,4 GHz.</td></tr>
+          <tr><td>« Aucune équipe suivie »</td><td>Choisissez vos équipes : <span class="path">Réglages › Équipes</span>.</td></tr>
+          <tr><td>Le match n'apparaît pas encore</td><td>L'appareil passe en direct à la mise au jeu, avec un petit délai. Vérifiez aussi que la démo est arrêtée (« DÉMO » ne doit pas être affiché).</td></tr>
+          <tr><td>Pas de sirène</td><td>Vérifiez <span class="path">Réglages › Son</span> (sirène activée, volume) et l'heure : la nuit, la sirène est coupée. Touchez « Tester la sirène ».</td></tr>
+          <tr><td>L'écran est trop sombre, ou noir</td><td>C'est peut-être le mode nuit : touchez l'écran. Sinon, montez la luminosité dans <span class="path">Réglages › Affichage</span>.</td></tr>
+          <tr><td>L'image est à l'envers</td><td><span class="path">Réglages › Système › Écran tourné de 180°</span>.</td></tr>
+          <tr><td>Le toucher tombe à côté</td><td><span class="path">Réglages › Système › Test du tactile</span> : la croix doit apparaître sous le doigt. Si ce n'est pas le cas, parlez-en à Marc.</td></tr>
+          <tr><td>Les données semblent figées</td><td>Le <b>Diagnostic</b> (<span class="path">Réglages › Système</span>, ou un appui long sur le haut de l'écran principal) montre quand les données ont été lues la dernière fois et l'état du Wi-Fi.</td></tr>
+          <tr><td>Rien ne va plus</td><td><span class="path">Réglages › Système › Réinitialisation complète</span> efface tout (Wi-Fi, équipes, réglages) ; l'appareil redémarre comme au premier jour.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">Hockey JumboTron · manuel de la version 1.6.1 (décembre 2026). Les données des matchs viennent directement des ligues, par le Wi-Fi de la maison.</div>
+</footer>
+
+</body>
+</html>
