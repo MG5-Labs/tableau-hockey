@@ -84,7 +84,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
   <div class="wrap">
     <div>
       <h1>Hockey JumboTron</h1>
-      <div class="sub">Manuel de l'utilisateur · version 1.6.1</div>
+      <div class="sub">Manuel de l'utilisateur · version 1.7.1</div>
       <p>Votre petit tableau de scores suit vos équipes tout seul : il montre le match en direct, le pointage, les buts, les pénalités, le calendrier et le classement. Une fois branché et relié au Wi-Fi, vous n'avez rien à toucher.</p>
       <ul class="quick">
         <li><b>1</b><span>Branchez l'appareil et reliez-le au Wi-Fi de la maison avec votre téléphone.</span></li>
@@ -94,7 +94,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
     </div>
     <figure class="screen">
       <span class="px"><img src="images/01_direct.png" alt="Écran principal pendant un match en direct : Toronto 1, Montréal 2, 2e période, 2:55 à jouer"></span>
-      <figcaption>L'écran principal pendant un match en direct. Les captures de ce manuel montrent les équipes par leurs couleurs et leurs abréviations ; votre appareil affiche leurs logos.</figcaption>
+      <figcaption>L'écran principal pendant un match en direct. Les captures de ce manuel montrent les équipes par leurs couleurs et leurs abréviations ; votre appareil affiche les logos des équipes et des ligues.</figcaption>
     </figure>
   </div>
 </header>
@@ -152,6 +152,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
           <li>Vous pouvez suivre jusqu'à 12 équipes, de ligues différentes si vous voulez.</li>
         </ul>
         <p>Revenez en arrière avec la flèche en haut à gauche : le choix est enregistré.</p>
+        <p>Choisissez aussi la ville de votre <a href="#meteo">météo</a>.</p>
       </div>
     </div>
   </div>
@@ -160,7 +161,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
 <section id="ecran">
   <div class="wrap">
     <h2>L'écran principal fonctionne tout seul</h2>
-    <p class="lead">Chaque équipe suivie a sa propre « carte ». L'appareil choisit lui-même quoi montrer : un match en direct passe toujours en premier, et un but fait sauter l'écran sur son match.</p>
+    <p class="lead">Chaque équipe suivie a sa propre « carte ». L'appareil choisit lui-même quoi montrer : un match en direct passe toujours en premier, un but fait sauter l'écran sur son match, et un match sur le point de commencer garde l'écran.</p>
     <div class="two">
       <figure class="screen anat">
         <span class="px" style="position:relative">
@@ -178,7 +179,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
         </span>
       </figure>
       <ol class="legend">
-        <li><span>La ligue du match.</span></li>
+        <li><span>La ligue du match : son logo, son abréviation, ou les deux (<span class="path">Réglages › Affichage › Ligue (en haut)</span>).</span></li>
         <li><span>L'état du match : <span class="tag">AUJOURD'HUI</span> ou <span class="tag">AVANT-MATCH</span>, <span class="tag live">EN DIRECT</span>, <span class="tag">ENTRACTE</span> ou <span class="tag">TERMINÉ</span>.</span></li>
         <li><span>L'équipe suivie de cette carte et sa position (« MTL 1/3 » : première de trois), puis la force du signal Wi-Fi.</span></li>
         <li><span>Petites flèches : touchez le bord gauche ou droit de l'écran pour passer à l'équipe précédente ou suivante.</span></li>
@@ -206,11 +207,23 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
 
     <h3>Avant, pendant et après le match</h3>
     <div class="shots">
-      <figure class="screen"><span class="px"><img src="images/04_avant_match.png" alt="Écran avant le match"></span><figcaption><b>Avant le match</b> : l'heure de la mise au jeu, l'aréna et le temps qui reste avant le début. « @ » : l'équipe de gauche joue à l'étranger.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/04_avant_match.png" alt="Écran avant le match"></span><figcaption><b>Avant le match</b> : l'heure de la mise au jeu, l'aréna et le temps qui reste avant le début. « @ » : l'équipe de gauche joue à l'étranger. Environ 30 minutes avant le début, « AVANT-MATCH » s'affiche et l'écran reste sur ce match, sauf si une autre de vos équipes joue déjà.</figcaption></figure>
       <figure class="screen"><span class="px"><img src="images/02b_entracte.png" alt="Écran pendant l'entracte"></span><figcaption><b>Entracte</b> : le pointage reste affiché, avec la période qui vient de finir.</figcaption></figure>
       <figure class="screen"><span class="px"><img src="images/03_termine.png" alt="Écran du match terminé"></span><figcaption><b>Match terminé</b> : le pointage final, et les buteurs qui défilent dans le bandeau.</figcaption></figure>
-      <figure class="screen"><span class="px"><img src="images/05_veille.png" alt="Écran sans match avec l'horloge"></span><figcaption><b>Sans match</b> : l'heure et la date, le prochain match et le dernier résultat de l'équipe.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/05b_veille_meteo_neige.png" alt="Écran sans match avec l'horloge et la météo"></span><figcaption><b>Sans match</b> : l'heure, la date et la <a href="#meteo">météo</a>, avec le prochain match et le dernier résultat de l'équipe.</figcaption></figure>
       <figure class="screen"><span class="px"><img src="images/13_veille_classement.png" alt="Classement de la ligue"></span><figcaption><b>Classement</b> : il revient en alternance avec la carte de l'équipe quand il n'y a pas de match.</figcaption></figure>
+    </div>
+
+    <div class="two" id="meteo" style="margin-top:40px">
+      <div>
+        <h3 style="margin-top:0">La météo</h3>
+        <p>Quand l'équipe affichée ne joue pas, la météo de votre ville apparaît sous l'heure : la température, l'état du ciel, puis le maximum et le minimum de la journée. Elle se met à jour environ aux 30 minutes, moins souvent pendant un match en direct.</p>
+        <p>Pour choisir la ville : <span class="path">Réglages › Affichage › Météo</span>, puis touchez la ville la plus proche de chez vous. Glissez vers le haut ou le bas pour voir toute la liste. La première case, <b>Pas de météo</b>, la retire de l'écran.</p>
+      </div>
+      <figure class="screen">
+        <span class="px"><img src="images/18b_ville_meteo.png" alt="Liste des villes pour la météo"></span>
+        <figcaption>Le choix de la ville : la case bleue est la ville choisie.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -318,7 +331,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
         <tbody>
           <tr><td>Équipes</td><td>Suivre ou retirer des équipes, par ligue (voir <a href="#demarrage">Premier démarrage</a>).</td><td>aucune</td></tr>
           <tr><td>Son</td><td><b>Sirène de but</b> oui ou non ; <b>Volume</b> ; <b>Tester la sirène</b> ; <b>But adverse</b> : aucun, sifflet ou sirène (toucher un choix le fait entendre).</td><td>sirène oui, volume 70 %, sifflet</td></tr>
-          <tr><td>Affichage</td><td><b>Luminosité</b> ; <b>Logos des équipes</b> (sinon, couleurs et abréviations) ; <b>Bandeau des autres matchs</b> ; <b>Mode nuit</b> et ses heures ; <b>La nuit, l'écran est</b> tamisé ou éteint ; vue du <b>Calendrier</b> à l'ouverture (Liste ou Mois).</td><td>80 %, logos oui, bandeau oui, nuit de 23 h à 7 h, tamisé, Liste</td></tr>
+          <tr><td>Affichage</td><td><b>Luminosité</b> ; <b>Logos des équipes</b> (sinon, couleurs et abréviations) ; <b>Ligue (en haut)</b> : texte, logo ou les deux ; <b>Météo</b> : la ville, ou aucune ; <b>Bandeau des autres matchs</b> ; <b>Mode nuit</b> et ses heures ; <b>La nuit, l'écran est</b> tamisé ou éteint ; vue du <b>Calendrier</b> à l'ouverture (Liste ou Mois).</td><td>80 %, logos oui, logo de la ligue, bandeau oui, nuit de 23 h à 7 h, tamisé, Liste</td></tr>
           <tr><td>Wi-Fi</td><td>Le réseau, l'état de la connexion et l'adresse de l'appareil ; <b>Relancer le portail de configuration</b> pour changer de réseau.</td><td>—</td></tr>
           <tr><td>Démo</td><td><b>Lancer la démo</b> : un match rejoué en accéléré (environ 5 minutes, puis il recommence) avec des buts, un but refusé, des avantages numériques et une prolongation. « DÉMO » s'affiche à l'écran. Pour revenir aux vrais matchs : <b>Arrêter la démo</b>.</td><td>arrêtée</td></tr>
           <tr><td>Système</td><td>Version ; <b>Mise à jour</b> ; <b>Aide</b> (un code QR qui ouvre ce manuel sur votre téléphone) ; <b>Diagnostic</b> ; <b>Écran tourné de 180°</b> ; <b>Lumière au but</b> ; <b>Test du tactile</b> ; <b>Test des couleurs</b> ; <b>Redémarrer</b> ; <b>Réinitialisation complète</b> (efface le Wi-Fi, les équipes et les réglages, après confirmation).</td><td>lumière oui</td></tr>
@@ -366,6 +379,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
         </ol>
         <p>Le bouton <b>Vérifier</b> cherche une nouvelle version tout de suite. Si une installation échoue (Wi-Fi coupé, par exemple), l'écran affiche « Échec de la mise à jour » : la version installée est conservée et vous pouvez réessayer plus tard.</p>
         <p>Les nouveautés de chaque version sont décrites dans les notes de version.</p>
+        <p>Les logos ne font pas partie des mises à jour par le Wi-Fi. Si un logo de ligue manque, son abréviation s'affiche à la place.</p>
       </div>
       <div class="shots" style="margin-top:0">
         <figure class="screen"><span class="px"><img src="images/19b_maj_disponible.png" alt="Une nouvelle version est disponible"></span><figcaption>Une nouvelle version est prête à installer.</figcaption></figure>
@@ -401,7 +415,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
 </main>
 
 <footer>
-  <div class="wrap">Hockey JumboTron · manuel de la version 1.6.1 (décembre 2026). Les données des matchs viennent directement des ligues, par le Wi-Fi de la maison.</div>
+  <div class="wrap">Hockey JumboTron · manuel de la version 1.7.1 (décembre 2026). Les données des matchs viennent directement des ligues, par le Wi-Fi de la maison. Météo : <a href="https://open-meteo.com/">Open-Meteo.com</a>.</div>
 </footer>
 
 </body>
