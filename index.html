@@ -197,21 +197,24 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
         <h3>Passer d'une équipe à l'autre</h3>
         <p>Glissez le doigt vers la gauche ou la droite, ou touchez les petites flèches sur les côtés. L'écran reste sur votre choix pendant une minute, puis l'appareil reprend la main.</p>
         <p>Si plusieurs de vos équipes jouent en même temps, l'écran passe de l'une à l'autre toutes les 15 secondes. Quand il y a un but, il montre ce match pendant 30 secondes.</p>
+        <p>Quand aucune de vos équipes ne joue, l'écran passe d'une équipe à l'autre toutes les 20 secondes. Si vous préférez un écran qui ne bouge pas, choisissez <span class="path">Réglages › Affichage › Équipes hors match</span> › <b>Liste</b> : les prochains matchs de toutes vos équipes s'affichent ensemble, par date.</p>
       </div>
       <div>
         <h3>Toucher le centre</h3>
         <p>Pendant un match ou après la fin, touchez le centre de l'écran pour ouvrir les <a href="#details">détails du match</a>.</p>
-        <p>Quand il n'y a pas de match, toucher le centre fait passer tout de suite de la carte de l'équipe au classement de sa ligue.</p>
+        <p>Le <b>classement</b> s'ouvre avec la petite icône en forme de podium, à côté du calendrier (en bas à gauche).</p>
       </div>
     </div>
 
     <h3>Avant, pendant et après le match</h3>
     <div class="shots">
-      <figure class="screen"><span class="px"><img src="images/04_avant_match.png" alt="Écran avant le match"></span><figcaption><b>Avant le match</b> : l'heure de la mise au jeu, l'aréna et le temps qui reste avant le début. « @ » : l'équipe de gauche joue à l'étranger. Environ 30 minutes avant le début, « AVANT-MATCH » s'affiche et l'écran reste sur ce match, sauf si une autre de vos équipes joue déjà.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/04_avant_match.png" alt="Écran avant le match"></span><figcaption><b>Avant le match</b> : l'heure de la mise au jeu, l'aréna et le temps qui reste avant le début. « @ » : l'équipe de gauche joue à l'étranger. Cet écran apparaît environ 30 minutes avant le début, avec « AVANT-MATCH » : il reste sur ce match, sauf si une autre de vos équipes joue déjà.</figcaption></figure>
       <figure class="screen"><span class="px"><img src="images/02b_entracte.png" alt="Écran pendant l'entracte"></span><figcaption><b>Entracte</b> : le pointage reste affiché, avec la période qui vient de finir.</figcaption></figure>
-      <figure class="screen"><span class="px"><img src="images/03_termine.png" alt="Écran du match terminé"></span><figcaption><b>Match terminé</b> : le pointage final, et les buteurs qui défilent dans le bandeau.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/03_termine.png" alt="Écran du match terminé"></span><figcaption><b>Match terminé</b> : le pointage final, et les buteurs qui défilent dans le bandeau. Il reste affiché une heure après la fin, puis l'heure revient.</figcaption></figure>
       <figure class="screen"><span class="px"><img src="images/05b_veille_meteo_neige.png" alt="Écran sans match avec l'horloge et la météo"></span><figcaption><b>Sans match</b> : l'heure, la date et la <a href="#meteo">météo</a>, avec le prochain match et le dernier résultat de l'équipe.</figcaption></figure>
-      <figure class="screen"><span class="px"><img src="images/13_veille_classement.png" alt="Classement de la ligue"></span><figcaption><b>Classement</b> : il revient en alternance avec la carte de l'équipe quand il n'y a pas de match.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/04b_veille_match_ce_soir.png" alt="Écran sans match avec le match de ce soir"></span><figcaption><b>Match plus tard aujourd'hui</b> : l'heure reste à l'écran ; à droite, l'adversaire, l'heure du match et le temps qui reste.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/05e_veille_liste.png" alt="Écran sans match en mode Liste"></span><figcaption><b>Mode « Liste »</b> : les prochains matchs de toutes vos équipes, par date, sans passer d'une équipe à l'autre.</figcaption></figure>
+      <figure class="screen"><span class="px"><img src="images/13_classement.png" alt="Classement de la ligue"></span><figcaption><b>Classement</b> (icône podium) : toute la ligue, division par division, vos équipes en surbrillance. Un onglet par ligue suivie ; glissez vers le haut ou le bas pour défiler.</figcaption></figure>
     </div>
 
     <div class="two" id="meteo" style="margin-top:40px">
@@ -331,7 +334,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
         <tbody>
           <tr><td>Équipes</td><td>Suivre ou retirer des équipes, par ligue (voir <a href="#demarrage">Premier démarrage</a>).</td><td>aucune</td></tr>
           <tr><td>Son</td><td><b>Sirène de but</b> oui ou non ; <b>Volume</b> ; <b>Tester la sirène</b> ; <b>But adverse</b> : aucun, sifflet ou sirène (toucher un choix le fait entendre).</td><td>sirène oui, volume 70 %, sifflet</td></tr>
-          <tr><td>Affichage</td><td><b>Luminosité</b> ; <b>Logos des équipes</b> (sinon, couleurs et abréviations) ; <b>Ligue (en haut)</b> : texte, logo ou les deux ; <b>Météo</b> : la ville, ou aucune ; <b>Bandeau des autres matchs</b> ; <b>Mode nuit</b> et ses heures ; <b>La nuit, l'écran est</b> tamisé ou éteint ; vue du <b>Calendrier</b> à l'ouverture (Liste ou Mois).</td><td>80 %, logos oui, logo de la ligue, bandeau oui, nuit de 23 h à 7 h, tamisé, Liste</td></tr>
+          <tr><td>Affichage</td><td><b>Luminosité</b> ; <b>Logos des équipes</b> (sinon, couleurs et abréviations) ; <b>Ligue (en haut)</b> : texte, logo ou les deux ; <b>Météo</b> : la ville, ou aucune ; <b>Équipes hors match</b> : Rotation (une équipe à la fois) ou Liste (les prochains matchs de toutes les équipes) ; <b>Bandeau des autres matchs</b> ; <b>Mode nuit</b> et ses heures ; <b>La nuit, l'écran est</b> tamisé ou éteint ; vue du <b>Calendrier</b> à l'ouverture (Liste ou Mois).</td><td>80 %, logos oui, logo de la ligue, Rotation, bandeau oui, nuit de 23 h à 7 h, tamisé, Liste</td></tr>
           <tr><td>Wi-Fi</td><td>Le réseau, l'état de la connexion et l'adresse de l'appareil ; <b>Relancer le portail de configuration</b> pour changer de réseau.</td><td>—</td></tr>
           <tr><td>Démo</td><td><b>Lancer la démo</b> : un match rejoué en accéléré (environ 5 minutes, puis il recommence) avec des buts, un but refusé, des avantages numériques et une prolongation. « DÉMO » s'affiche à l'écran. Pour revenir aux vrais matchs : <b>Arrêter la démo</b>.</td><td>arrêtée</td></tr>
           <tr><td>Système</td><td>Version ; <b>Mise à jour</b> ; <b>Aide</b> (un code QR qui ouvre ce manuel sur votre téléphone) ; <b>Diagnostic</b> ; <b>Écran tourné de 180°</b> ; <b>Lumière au but</b> ; <b>Test du tactile</b> ; <b>Test des couleurs</b> ; <b>Redémarrer</b> ; <b>Réinitialisation complète</b> (efface le Wi-Fi, les équipes et les réglages, après confirmation).</td><td>lumière oui</td></tr>
