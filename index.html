@@ -49,6 +49,10 @@ section:nth-of-type(even){background:var(--soft)}
 .screen img{display:block;width:100%;height:auto;border-radius:4px}
 .screen figcaption{font-size:15px;color:var(--dim);margin-top:8px}
 .top .screen figcaption{color:#9aa3b5}
+.photo{margin:0}
+.photo img{display:block;width:100%;height:auto;border-radius:12px}
+.photo figcaption{font-size:15px;color:var(--dim);margin-top:8px}
+.top .photo figcaption{color:#9aa3b5}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:22px}
 .anat{position:relative}
 .pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:#ffffff;color:#0b1020;border:2px solid #e22430;font:700 15px/22px "Barlow Condensed",sans-serif;text-align:center}
@@ -84,10 +88,10 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
   <div class="wrap">
     <div>
       <h1>Hockey JumboTron</h1>
-      <div class="sub">Manuel de l'utilisateur · version 1.7.1</div>
+      <div class="sub">Manuel de l'utilisateur · version 1.8.2</div>
       <p>Votre petit tableau de scores suit vos équipes tout seul : il montre le match en direct, le pointage, les buts, les pénalités, le calendrier et le classement. Une fois branché et relié au Wi-Fi, vous n'avez rien à toucher.</p>
       <ul class="quick">
-        <li><b>1</b><span>Branchez l'appareil et reliez-le au Wi-Fi de la maison avec votre téléphone.</span></li>
+        <li><b>1</b><span>Branchez l'appareil (câble USB-C sur le côté) et reliez-le au Wi-Fi de la maison avec votre téléphone.</span></li>
         <li><b>2</b><span>Touchez l'engrenage et choisissez vos équipes.</span></li>
         <li><b>3</b><span>C'est tout. Le match en cours s'affiche tout seul, et la sirène sonne à chaque but de vos équipes.</span></li>
       </ul>
@@ -101,6 +105,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
 
 <nav aria-label="Sections">
   <div class="wrap">
+    <a href="#appareil">L'appareil</a>
     <a href="#demarrage">Premier démarrage</a>
     <a href="#ecran">L'écran principal</a>
     <a href="#match">Pendant le match</a>
@@ -114,6 +119,47 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
 </nav>
 
 <main>
+
+<section id="appareil">
+  <div class="wrap">
+    <h2>L'appareil : un câble et deux petits trous</h2>
+    <div class="two">
+      <div>
+        <h3>Le brancher</h3>
+        <p>Branchez le câble <b>USB-C</b> fourni dans le port sur le côté droit de l'appareil, et l'autre bout dans un chargeur USB, comme celui d'un téléphone (le chargeur n'est pas fourni). Il n'y a ni interrupteur ni pile : l'appareil démarre dès qu'il est branché, et il reste branché en tout temps.</p>
+        <h3>Le placer</h3>
+        <ul>
+          <li>Debout sur un meuble, à un endroit où vous le voyez bien et où le Wi-Fi de la maison se rend.</li>
+          <li>Laissez le dos un peu dégagé : le haut-parleur est derrière.</li>
+          <li>Évitez le plein soleil sur l'écran et la chaleur (au-dessus d'un calorifère, par exemple).</li>
+        </ul>
+        <p>L'écran est tactile : touchez-le du bout du doigt, sans appuyer fort. Pour le nettoyer, un linge doux et sec suffit.</p>
+      </div>
+      <figure class="photo">
+        <img src="images/30_appareil_face.jpg" alt="Illustration de l'appareil vu de face, avec le port USB-C sur le côté droit">
+        <figcaption>L'écran tactile à l'avant, le port USB-C sur le côté droit.</figcaption>
+      </figure>
+    </div>
+
+    <div class="two flip" style="margin-top:36px">
+      <figure class="photo">
+        <img src="images/31_appareil_dos.jpg" alt="Illustration du dos de l'appareil : les trous RST et BOOT à gauche, la grille du haut-parleur, quatre vis">
+        <figcaption>Le dos : les trous <b>RST</b> (redémarrer) et <b>BOOT</b> (tout effacer), la grille du haut-parleur et les quatre vis du boîtier.</figcaption>
+      </figure>
+      <div>
+        <h3>Les deux petits trous au dos</h3>
+        <p>Il n'y a pas de bouton à l'extérieur. Les deux boutons de l'appareil sont dans le boîtier, derrière deux petits trous. Pour les atteindre, enfoncez doucement un <b>trombone déplié</b> jusqu'à sentir le petit clic.</p>
+        <ul>
+          <li><b>RST</b> (redémarrer) : un appui court redémarre l'appareil, comme si vous le débranchiez. Vos réglages restent enregistrés.</li>
+          <li><b>BOOT</b> (tout effacer) : gardez-le enfoncé. Après une seconde, l'écran devient rouge et affiche « Réinitialisation dans 5 s ». Relâchez avant la fin pour annuler. Au bout de 5 secondes, l'appareil efface le Wi-Fi, les équipes et les réglages, puis redémarre comme au premier jour.</li>
+        </ul>
+        <div class="note">Vous n'aurez presque jamais besoin de ces trous : tout se fait aussi par l'écran, dans <span class="path">Réglages › Système</span>. Ils servent surtout si l'écran ne répond plus.</div>
+        <p>Les quatre vis tiennent le boîtier fermé. Il n'y a rien à ouvrir ni à changer à l'intérieur.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
 
 <section id="demarrage">
   <div class="wrap">
@@ -152,7 +198,6 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
           <li>Vous pouvez suivre jusqu'à 12 équipes, de ligues différentes si vous voulez.</li>
         </ul>
         <p>Revenez en arrière avec la flèche en haut à gauche : le choix est enregistré.</p>
-        <p>Choisissez aussi la ville de votre <a href="#meteo">météo</a>.</p>
       </div>
     </div>
   </div>
@@ -173,9 +218,10 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
           <span class="pin" style="left:50%;top:30%">5</span>
           <span class="pin" style="left:30%;top:68%">6</span>
           <span class="pin" style="left:76%;top:82%">7</span>
-          <span class="pin" style="left:13%;top:93%">8</span>
-          <span class="pin" style="left:60%;top:93%">9</span>
-          <span class="pin" style="left:86%;top:93%">10</span>
+          <span class="pin" style="left:7.6%;top:100%">8</span>
+          <span class="pin" style="left:15.8%;top:100%">9</span>
+          <span class="pin" style="left:50%;top:100%">10</span>
+          <span class="pin" style="left:93.6%;top:100%">11</span>
         </span>
       </figure>
       <ol class="legend">
@@ -187,6 +233,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
         <li><span>La période et le temps qui reste.</span></li>
         <li><span>Le bandeau : le dernier but (buteur et passeurs) pendant un match, ou les pointages des autres matchs qui défilent.</span></li>
         <li><span>Le <b>calendrier</b>.</span></li>
+        <li><span>Le <b>classement</b> (podium).</span></li>
         <li><span>Les points : un par équipe suivie ; le point blanc est la carte affichée.</span></li>
         <li><span>Les <b>réglages</b> (engrenage).</span></li>
       </ol>
@@ -283,10 +330,10 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
 
 <section id="but">
   <div class="wrap">
-    <h2>BUT! La sirène, l'écran et la lumière</h2>
+    <h2>BUT! La sirène et l'écran</h2>
     <div class="two">
       <div>
-        <p>À chaque but dans un match d'une de vos équipes, l'écran au complet passe aux couleurs et au logo de l'équipe qui marque, et affiche <b>BUT!</b>. La lumière au dos de l'appareil clignote aux mêmes couleurs.</p>
+        <p>À chaque but dans un match d'une de vos équipes, l'écran au complet passe aux couleurs et au logo de l'équipe qui marque, et affiche <b>BUT!</b>.</p>
         <ul>
           <li><b>But de votre équipe</b> : la sirène de but retentit.</li>
           <li><b>But de l'équipe adverse</b> : un son plus discret, un coup de sifflet d'arbitre par défaut. Vous pouvez le changer pour une sirène grave ou aucun son (<span class="path">Réglages › Son › But adverse</span>).</li>
@@ -334,10 +381,10 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
         <tbody>
           <tr><td>Équipes</td><td>Suivre ou retirer des équipes, par ligue (voir <a href="#demarrage">Premier démarrage</a>).</td><td>aucune</td></tr>
           <tr><td>Son</td><td><b>Sirène de but</b> oui ou non ; <b>Volume</b> ; <b>Tester la sirène</b> ; <b>But adverse</b> : aucun, sifflet ou sirène (toucher un choix le fait entendre).</td><td>sirène oui, volume 70 %, sifflet</td></tr>
-          <tr><td>Affichage</td><td><b>Luminosité</b> ; <b>Logos des équipes</b> (sinon, couleurs et abréviations) ; <b>Ligue (en haut)</b> : texte, logo ou les deux ; <b>Météo</b> : la ville, ou aucune ; <b>Équipes hors match</b> : Rotation (une équipe à la fois) ou Liste (les prochains matchs de toutes les équipes) ; <b>Bandeau des autres matchs</b> ; <b>Mode nuit</b> et ses heures ; <b>La nuit, l'écran est</b> tamisé ou éteint ; vue du <b>Calendrier</b> à l'ouverture (Liste ou Mois).</td><td>80 %, logos oui, logo de la ligue, Rotation, bandeau oui, nuit de 23 h à 7 h, tamisé, Liste</td></tr>
+          <tr><td>Affichage</td><td><b>Luminosité</b> ; <b>Logos des équipes</b> (sinon, couleurs et abréviations) ; <b>Ligue (en haut)</b> : texte, logo ou les deux ; <b>Météo</b> : la ville, ou aucune ; <b>Équipes hors match</b> : Rotation (une équipe à la fois) ou Liste (les prochains matchs de toutes les équipes) ; <b>Bandeau des autres matchs</b> ; <b>Mode nuit</b> et ses heures ; <b>La nuit, l'écran est</b> tamisé ou éteint ; vue du <b>Calendrier</b> à l'ouverture (Liste ou Mois).</td><td>80 %, logos oui, logo de la ligue, Rotation, bandeau oui, nuit de 23 h à 7 h, tamisé, Mois</td></tr>
           <tr><td>Wi-Fi</td><td>Le réseau, l'état de la connexion et l'adresse de l'appareil ; <b>Relancer le portail de configuration</b> pour changer de réseau.</td><td>—</td></tr>
           <tr><td>Démo</td><td><b>Lancer la démo</b> : un match rejoué en accéléré (environ 5 minutes, puis il recommence) avec des buts, un but refusé, des avantages numériques et une prolongation. « DÉMO » s'affiche à l'écran. Pour revenir aux vrais matchs : <b>Arrêter la démo</b>.</td><td>arrêtée</td></tr>
-          <tr><td>Système</td><td>Version ; <b>Mise à jour</b> ; <b>Aide</b> (un code QR qui ouvre ce manuel sur votre téléphone) ; <b>Diagnostic</b> ; <b>Écran tourné de 180°</b> ; <b>Lumière au but</b> ; <b>Test du tactile</b> ; <b>Test des couleurs</b> ; <b>Redémarrer</b> ; <b>Réinitialisation complète</b> (efface le Wi-Fi, les équipes et les réglages, après confirmation).</td><td>lumière oui</td></tr>
+          <tr><td>Système</td><td>Version ; <b>Mise à jour</b> ; <b>Aide</b> (un code QR qui ouvre ce manuel sur votre téléphone) ; <b>Diagnostic</b> ; <b>Écran tourné de 180°</b> ; <b>Test du tactile</b> ; <b>Test des couleurs</b> ; <b>Redémarrer</b> ; <b>Réinitialisation complète</b> (efface le Wi-Fi, les équipes et les réglages, après confirmation).</td><td>—</td></tr>
         </tbody>
       </table>
     </div>
@@ -358,7 +405,6 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
         <ul>
           <li>l'écran est <b>tamisé</b>, ou <b>éteint</b> si vous préférez ;</li>
           <li>la sirène et le son du but adverse sont coupés ;</li>
-          <li>la lumière au dos suit l'écran : tamisée, ou éteinte avec lui.</li>
         </ul>
       </div>
       <div>
@@ -408,7 +454,8 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
           <tr><td>L'image est à l'envers</td><td><span class="path">Réglages › Système › Écran tourné de 180°</span>.</td></tr>
           <tr><td>Le toucher tombe à côté</td><td><span class="path">Réglages › Système › Test du tactile</span> : la croix doit apparaître sous le doigt. Si ce n'est pas le cas, parlez-en à Marc.</td></tr>
           <tr><td>Les données semblent figées</td><td>Le <b>Diagnostic</b> (<span class="path">Réglages › Système</span>, ou un appui long sur le haut de l'écran principal) montre quand les données ont été lues la dernière fois et l'état du Wi-Fi.</td></tr>
-          <tr><td>Rien ne va plus</td><td><span class="path">Réglages › Système › Réinitialisation complète</span> efface tout (Wi-Fi, équipes, réglages) ; l'appareil redémarre comme au premier jour.</td></tr>
+          <tr><td>L'écran ne répond plus au toucher</td><td>Débranchez l'appareil quelques secondes, ou enfoncez un trombone dans le trou <b>RST</b> au dos (voir <a href="#appareil">L'appareil</a>).</td></tr>
+          <tr><td>Rien ne va plus</td><td><span class="path">Réglages › Système › Réinitialisation complète</span> efface tout (Wi-Fi, équipes, réglages) ; l'appareil redémarre comme au premier jour. Si l'écran ne répond plus, gardez le trou <b>BOOT</b> enfoncé 5 secondes avec un trombone.</td></tr>
         </tbody>
       </table>
     </div>
@@ -418,7 +465,7 @@ footer{padding:32px 0;color:var(--dim);font-size:15px}
 </main>
 
 <footer>
-  <div class="wrap">Hockey JumboTron · manuel de la version 1.7.1 (décembre 2026). Les données des matchs viennent directement des ligues, par le Wi-Fi de la maison. Météo : <a href="https://open-meteo.com/">Open-Meteo.com</a>.</div>
+  <div class="wrap">Hockey JumboTron · manuel de la version 1.8.2 (décembre 2026). Les données des matchs viennent directement des ligues, par le Wi-Fi de la maison. Météo : <a href="https://open-meteo.com/">Open-Meteo.com</a>.</div>
 </footer>
 
 </body>
